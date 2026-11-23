@@ -2,12 +2,12 @@
   "repos": {
     "sep/luxafor-cli": {
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-23",
       "last_pushed_at": "2026-09-22T14:44:06Z"
     },
     "sep/cc-status-plugin": {
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-23",
       "last_pushed_at": "2026-11-12T18:17:55Z"
     }
   },
